@@ -1,4 +1,4 @@
-Adapter for routing analog potentials from [Zotino](https://github.com/sinara-hw/Zotino/wiki), [Fastino](https://github.com/sinara-hw/Fastino/wiki), and [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) IDC headers to BNC. 
+Adapter for routing the IDC26 connectors on [Zotino](https://github.com/sinara-hw/Zotino/wiki), [Fastino](https://github.com/sinara-hw/Fastino/wiki), [Banker](https://github.com/sinara-hw/Banker/wiki), and [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) to BNC. 
 
 An SMA version is also [under development](https://github.com/sinara-hw/SMA_IDC_Adapter)
 
